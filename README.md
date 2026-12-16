@@ -57,3 +57,8 @@ Department of Computer Science and Engineering, Pranveer Singh Institute of Tech
 ## Disclaimer
 
 This is an academic project. Eligibility results will be informational only, so users should always confirm details on the official scheme portal before applying.
+
+## Team Collaboration
+
+All team members work on separate feature branches.
+Changes are reviewed through pull requests before merging.
